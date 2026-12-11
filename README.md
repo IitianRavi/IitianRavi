@@ -1,34 +1,156 @@
-<h1 align="center">Hi 👋, I'm Ravi Shankar Soni</h1>
-<h3 align="center">A passionate AI & AI Automation Engineer from India</h3>
+\<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=iitianravi&label=Profile%20views&color=0e75b6&style=flat" alt="iitianravi" /> </p>
+# Hi 👋, I'm Ravi Shankar Soni
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=iitianravi" alt="iitianravi" /></a> </p>
+### 🚀 Aspiring AI Engineer | AI Automation Developer | Python Developer
 
-- 🔭 I’m currently working on [NeuroFit](https://github.com/IitianRavi/NEUROFIT)
+**Building intelligent applications, AI-powered tools, and automation systems.**
 
-- 🌱 I’m currently learning **AI Engineering, AI/ML, AI Automation**
+\<p>   \<a href="[https://github.com/IitianRavi](https://github.com/IitianRavi)">     \<img src="[https://komarev.com/ghpvc/?username=IitianRavi&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=IitianRavi\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>   \</a>   \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20Automation-blueviolet](https://img.shields.io/badge/Focus-AI%20%26%20Automation-blueviolet)" alt="Focus"/>   \<img src="[https://img.shields.io/badge/Location-India-orange](https://img.shields.io/badge/Location-India-orange)" alt="Location"/> \</p>
 
-- 👯 I’m looking to collaborate on [LynxAI](https://github.com/IitianRavi/lynxAI)
+\<p>   \<a href="[https://github.com/IitianRavi?tab=repositories](https://github.com/IitianRavi?tab=repositories)">     \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FIitianRavi&query=%24.public_repos&label=Public%20Repositories&color=blue](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FIitianRavi\&query=%24.public_repos\&label=Public%20Repositories\&color=blue)" alt="Public Repositories"/>   \</a>   \<a href="[https://github.com/IitianRavi?tab=stars](https://github.com/IitianRavi?tab=stars)">     \<img src="[https://img.shields.io/github/stars/IitianRavi?style=flat&label=NEUROFIT%20Stars](https://img.shields.io/github/stars/IitianRavi?style=flat\&label=NEUROFIT%20Stars)" alt="NEUROFIT Stars"/>   \</a> \</p>
 
-- 🤝 I’m looking for help with [NeuroFit](https://github.com/IitianRavi/NEUROFIT)
+\</div>
 
-- 💬 Ask me about **AI & AI Automation Engineer**
+---
 
-- 📫 How to reach me **soniravi9826@gmail.com**
+## 👨‍💻 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ravi shankar soni" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ravi shankar soni" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ravisoni_07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ravisoni_07" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/odewithraviii07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="odewithraviii07" height="30" width="40" /></a>
-</p>
+I'm Ravi Shankar Soni, an aspiring AI & Machine Learning Engineer passionate about building intelligent solutions and automating real-world workflows.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+- 🔭 Currently working on [**NeuroFit**](https://github.com/IitianRavi/NEUROFIT)
+- 🌱 Learning **AI Engineering, Machine Learning, Deep Learning & AI Automation**
+- 🤖 Exploring **LLMs, AI Agents, and intelligent automation**
+- 👯 Looking to collaborate on [**LynxAI**](https://github.com/IitianRavi/lynxAI)
+- 💡 Interested in building practical AI-powered applications.
+- 💬 Ask me about **Python, AI/ML, Computer Vision & AI Automation**
+- 📫 Reach me at: [**Email**](mailto\:soniravi9826@gmail.com)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=iitianravi&show_icons=true&locale=en&layout=compact" alt="iitianravi" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=iitianravi&show_icons=true&locale=en" alt="iitianravi" /></p>
+## 🚀 Featured Projects
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=iitianravi&" alt="iitianravi" /></p>
+\<table>
+\<tr>
+\<td width="50%">
+
+### 🧠 NeuroFit
+
+Computer Vision-based Smart Fitness Trainer.
+
+- Exercise detection
+- Posture analysis
+- Workout tracking
+- Fitness assistance
+
+**Tech:** Python · OpenCV · Computer Vision
+
+[View Repository →](https://github.com/IitianRavi/NEUROFIT)
+
+\</td>
+\<td width="50%">
+
+### 🤖 LynxAI
+
+An AI-focused project exploring intelligent tools and applications.
+
+**Tech:** Python · HTML · JavaScript
+
+[View Repository →](https://github.com/IitianRavi/lynxAI)
+
+\</td> \</tr> \<tr> \<td width="50%">
+
+### 📈 Stock Price Predictor
+
+Machine Learning-based stock price prediction project.
+
+[View Repository →](https://github.com/IitianRavi/Stock-Price-Predictor)
+
+\</td> \<td width="50%">
+
+### 📚 StudySync
+
+Smart Study Planner for Students.
+
+[View Repository →](https://github.com/IitianRavi/StudySync-)
+
+\</td> \</tr> \</table>
+
+---
+
+## 🛠️ Languages & Technologies
+
+### Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp,c,js,html,css](https://skillicons.dev/icons?i=python,cpp,c,js,html,css)" alt="Programming Languages"/> \</p>
+
+### AI / Machine Learning / Data Science
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)" alt="AI Technologies"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
+&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" alt="Seaborn"/>
+\</p>
+
+### Database & Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode](https://skillicons.dev/icons?i=mysql,git,github,vscode)" alt="Tools"/>   \<img src="[https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="SQL Server"/>   \<img src="[https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge\&logo=zapier\&logoColor=white)" alt="Zapier"/>   \<img src="[https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3.js&logoColor=white](https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge\&logo=d3.js\&logoColor=white)" alt="D3.js"/> \</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=IitianRavi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=IitianRavi\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=IitianRavi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=IitianRavi\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+
+\</div>
+
+### 🔥 Contribution Streak
+
+\<div align="center">
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=IitianRavi&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=IitianRavi\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+
+\</div>
+
+### 📈 Contribution Activity Graph
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=IitianRavi&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=IitianRavi\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph"/>
+
+\</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=IitianRavi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=IitianRavi\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4)" alt="GitHub Trophies"/>
+
+\</div>
+
+---
+
+## 📌 More About My GitHub
+
+\<p align="center">   \<a href="[https://github.com/IitianRavi?tab=repositories](https://github.com/IitianRavi?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Repositories"/>   \</a>   \<a href="[https://github.com/IitianRavi?tab=stars](https://github.com/IitianRavi?tab=stars)">     \<img src="[https://img.shields.io/badge/My%20Starred%20Projects-yellow?style=for-the-badge&logo=github](https://img.shields.io/badge/My%20Starred%20Projects-yellow?style=for-the-badge\&logo=github)" alt="Starred Projects"/>   \</a> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="mailto\:soniravi9826\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://github.com/IitianRavi](https://github.com/IitianRavi)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://leetcode.com/ravisoni_07](https://leetcode.com/ravisoni_07)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a>   \<a href="[https://auth.geeksforgeeks.org/user/odewithraviii07](https://auth.geeksforgeeks.org/user/odewithraviii07)">     \<img src="[https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)" alt="GeeksforGeeks"/>   \</a> \</p>
+
+\<div align="center">
+
+### 💡 "Turning ideas into intelligent solutions, one project at a time."
+
+**Thanks for visiting my profile! ⭐**
+
+\</div>
